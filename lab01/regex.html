@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let name = "Shreena"
+        let mobile = "9274022705"
+        let namePattern = /^[A-Za-z ]+$/
+        let mobilePattern = /^[0-9]{10}$/
+        if (name === "" || !namePattern.test(name)) {
+            console.log("Invalid name")
+        } 
+        else if (mobile === "" || !mobilePattern.test(mobile)) {
+            console.log("Invalid mobile number")
+        } 
+        else {
+            console.log("Valid details!")
+        }
+    </script>
+</body>
+</html>
