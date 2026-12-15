@@ -1,0 +1,15 @@
+to initialize : npm init -y (use this, because in npm init we have to answer
+all the questions)
+
+to install : npm install packageName OR npm i packageName
+when we write the package name in dependencies then we don't need to specifiy the
+name of the package everytime we can just write "npm install OR npm i"
+write -g for global
+
+for latest version : npm install packageName@version
+
+to update : npm update packageName
+
+to uninstall : npm uninstall packageName
+
+to list packages : npm ls
