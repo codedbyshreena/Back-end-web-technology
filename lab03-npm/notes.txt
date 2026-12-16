@@ -13,3 +13,30 @@ to update : npm update packageName
 to uninstall : npm uninstall packageName
 
 to list packages : npm ls
+
+EXTRA questions
+1. REPL
+read evaluate print loop is a interactive terminal in which we can run javascript code
+and see immediate output
+to launch it we write "node"
+to use basic command like help, save, break, exit we use dot operator
+
+2. ~ ^ 
+(1(major).2(minor).3(patch))
+sementic versioning ranges, tells npm which updates are safe to install
+3 types : major(big changes), minor(small changes, might not affect that much), patch
+^ : minor and patch(small bug fixes) updates allowed which don't change the package
+or add new features
+~ (tilde) : only for patch
+in package.json : it allows the version
+in package-lock.json : it gives the exact one only (always commit it to git)
+
+3. shallow and deep copy
+shallow copy only changes the mutated object/array and modifies in that not the
+original
+JSON.parse(JSON.stringify(obj)) : deep copy is made with this
+
+4. javascript vs es6
+javascript programming language, avoids frameworks
+es6 major update in that itself (ecmascript), technical standard on how it should work
+cleaner syntax
